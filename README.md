@@ -73,12 +73,5 @@ Me chamo André Ardasse, tenho 20 anos e sou natural do Pará, atualmente morand
 <br/>
 
 ### 📊 Estatísticas
-[![Status do GitHub](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-stats-extended.vercel.app/api?username=AndreArdasse)](https://github.com/stats-organization/github-stats-extended"
-/>
+[![André Ardasse's GitHub Stats](https://github-stats-extended.vercel.app/api?username=AndreArdasse&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=AndreArdasse&show_icons=true&include_all_commits=true&theme=tokyonight)
+  

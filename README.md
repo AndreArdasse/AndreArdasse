@@ -80,5 +80,5 @@ Me chamo André Ardasse, tenho 20 anos e sou natural do Pará, atualmente morand
     alt="GitHub Stats" 
     height="200" 
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Larissakich&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+    src="https://github-stats-extended.vercel.app/api?username=AndreArdasse)](https://github.com/stats-organization/github-stats-extended" 
   />

@@ -74,4 +74,6 @@ Me chamo André Ardasse, tenho 20 anos e sou natural do Pará, atualmente morand
 
 ### 📊 Estatísticas
 [![André Ardasse's GitHub Stats](https://github-stats-extended.vercel.app/api?username=AndreArdasse&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=AndreArdasse&show_icons=true&include_all_commits=true&theme=tokyonight)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=AndreArdasse&langs_count=4&theme=tokyonight)](https://github-stats-extended.vercel.app/api/top-langs?username=AndreArdasse&langs_count=4&theme=tokyonight)
   

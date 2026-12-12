@@ -1,4 +1,4 @@
-# 👩🏻‍💻 André Ardasse
+# André Ardasse Monteiro Lima
 
 **`Desenvolvedor Back-end`**
 

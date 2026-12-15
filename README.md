@@ -5,10 +5,10 @@
 Me chamo André Ardasse, tenho 20. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UVA e busco minha primeira oportunidade na área do Back-end
 <p align="left">
     <a href="https://github.com/AndreArdasse?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Larissakich?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+        <img
+            alt="Total de estrelas"
+            title="Total de estrelas GitHub"
+            src="https://custom-icon-badges.demolab.com/github/stars/AndreArdasse?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
         />
     </a>
     <a href="https://github.com/AndreArdasse?tab=followers">

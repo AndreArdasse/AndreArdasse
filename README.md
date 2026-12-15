@@ -4,7 +4,7 @@
 
 Me chamo André Ardasse, tenho 20. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UVA e busco minha primeira oportunidade na área do Back-end
 <p align="left">
-    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
+    <a href="https://github.com/AndreArdasse?tab=repositories&sort=stargazers">
         <img 
             alt="Total de estrelas" 
             title="Total de estrelas GitHub" 
